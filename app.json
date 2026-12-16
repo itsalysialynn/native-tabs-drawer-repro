@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "Native drawer repro",
+    "slug": "native-drawer-repro",
+    "scheme": "drawer-upstream-repro",
+    "ios": {
+      "bundleIdentifier": "com.example.drawerupstreamrepro"
+    },
+    "plugins": [
+      "expo-router"
+    ]
+  }
+}
